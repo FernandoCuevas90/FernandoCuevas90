@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Fernando 👋
 
-<!--
-**FernandoCuevas90/FernandoCuevas90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Backend Developer focused on .NET technologies.
 
-Here are some ideas to get you started:
+## Technologies
+- C#
+- ASP.NET Core
+- SQL Server
+- REST APIs
+- Git / GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+
+### GestionProductosAPI
+REST API built with ASP.NET Core implementing CRUD operations.
+
+### AgenciaAutomotriz
+C# application for managing vehicles and clients.
+
+### Restaurante.App
+Console application simulating restaurant management.
